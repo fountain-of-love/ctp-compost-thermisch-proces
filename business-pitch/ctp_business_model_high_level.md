@@ -1,159 +1,168 @@
-# Meerwaarderapport: CTP-Compost versus Bulkcompost
+CTP High-Level Business Model
+
 Prepared by: Yves Langeraert with Enigma
 
----
+⸻
 
-## 1. Inleiding
-Dit document verduidelijkt de **meerwaarde van CTP-compost** ten opzichte van klassieke **bulkcompost** afkomstig van grote verwerkingsinstallaties (EcoWerf, IOK, ILvA, Indaver). 
+1. Kern van het Businessmodel
 
-CTP-compost is géén standaard GFT-compost. Het is een **hoogwaardig, lokaal, biologisch actief bodemproduct** met structurele en economische voordelen die bulkcompost niet kan bieden.
+Het Compost Thermisch Proces (CTP) combineert lage-temperatuur warmteproductie, hoogwaardige compostproductie en lokale reststroomverwerking tot één geïntegreerd circulair energie- en bodemmodel. Door deze drie waardestromen te bundelen in één proces ontstaat een economisch robuuste, schaalbare en zeer rendabele oplossing voor landbouw, glastuinbouw, buurten, bedrijven en circulaire hubs.
 
-Het doel van dit rapport is deze verschillen scherp te definiëren en te onderbouwen met technische, agronomische en economische argumenten.
+CTP = Warmte + Compost + Lokale Afvalreductie.
 
----
+⸻
 
-## 2. Wat is bulkcompost?
-**Prijsrange:** €5–€25 per ton (1.000 kg)  
+2. Waardepropositie
 
-Bulkcompost komt voort uit grootschalige composteerinstallaties die werken met:
-- gemengde GFT-stromen 
-- hoge volumes (10.000–60.000 ton/jaar)
-- grove zeeffracties (10–20 mm)
-- homogenisatie als doel
+2.1 Voor landbouwbedrijven
+	•	Verwarming van stallen, loodsen en water.
+	•	Eigen reststromen gebruiken als energiebron.
+	•	Premium compost voor bodemopbouw.
 
-### Kenmerken van bulkcompost
-- Variabele kwaliteit
-- Grof materiaal, veel houtstructuur
-- Niet vers (lange doorlooptijden)
-- Minder actieve microbiologie
-- Transport-intensief
+2.2 Voor glastuinbouw
+	•	Continue basislastwarmte van 50–65°C.
+	•	Lage energiekost, minder afhankelijkheid van gas.
+	•	Droge en natte teelten profiteren van hogere bodemkwaliteit.
 
-**Belangrijk:** De lage prijs weerspiegelt **lage productiekosten** én **lage biologische kwaliteit**.
+2.3 Voor gemeenten & circulaire hubs
+	•	Lokale verwerking van GFT en groenafval.
+	•	Lagere afvalkosten en vermindering transportkilometers.
+	•	Verwarming van lokale gebouwen en technische diensten.
 
----
+2.4 Voor cohousing & kleine warmtenetten
+	•	Betaalbare lokale warmte.
+	•	Hoge autonomie, lage OPEX.
+	•	Combineert perfect met warmtepomp, zonthermie of WKO.
 
-## 3. Wat is CTP-compost?
-CTP-compost ontstaat uit een **thermisch geoptimaliseerd compostproces** met gecontroleerde parameters:
-- zuurstof, vocht en structuur
-- temperatuurprofielen (55–65°C plateau)
-- sensorgestuurde beluchting
-- constante biologische activiteit
+⸻
 
-### Kenmerken van CTP-compost
-- **Vers**: kortere cycli → meer actieve microbiologie
-- **Diep humusvormend**: minder verbranding, meer koolstofretentie
-- **Hoger CEC** (kationenuitwisselingscapaciteit)
-- **Homogeen** door thermische stabiliteit
-- **Hogere minerale beschikbaarheid**
-- **Lokale herkomst** → minder transport
+3. Inkomstenstromen
 
-CTP-compost heeft **bodemkwaliteit als kernproduct**, niet alleen volume.
+3.1 Warmtelevering
 
----
+Warmteverkoop via:
+	•	GJ-/kWh-tarief (zoals warmtenetten)
+	•	Warmte-abonnement (vaste prijs per maand)
 
-## 4. Technische voordelen van CTP-compost
-### 4.1 Hogere microbiële activiteit
-- Kortere residentietijd → meer levendige schimmels, bacteriën en actinomyceten
-- Microbiële diversiteit blijft behouden door gecontroleerde temperaturen
-- Geen overmatige thermische pieken (die microbiologie doden)
+Waarde: €20–€45/MWh.
 
-**Effect:** betere bodemstructuur, snellere humusopbouw.
+3.2 Compost / Bodemproducten
 
----
+CTP-compost is een premium bodemproduct (geen bulkcompost).
 
-### 4.2 Betere nutriëntenbeschikbaarheid
-- Thermische sturing zorgt voor mineralisatie zonder verbranding
-- Meer plantbeschikbare stikstof en fosfor
-- Stabielere koolstof-fracties
+Werkelijke economische waarde: €150–€750 per ton.
+	•	Retailvervangwaarde: €100–€280/ton.
+	•	Bodemkwaliteitswaarde: €100–€700/ha/jaar.
+	•	Waterretentie & klimaatadaptatie: €50–€400/ha/jaar.
+	•	Bespaarde GFT-keten: €40–€240/ton.
+	•	Koolstofopslag: €20–€200/ton CO₂.
 
-**Effect:** hogere opbrengsten in landbouw en tuinbouw.
+3.3 Lokale reststroomverwerking
+	•	Bespaarde transportkosten: €40–€120/ton.
+	•	Bespaarde verwerkingskosten: €60–€120/ton.
 
----
+Totale waarde: €100–€240/ton.
 
-### 4.3 Constante kwaliteit door sensortechniek
-Bulkcompost: variabel door wisselende input en grote volumes.  
-CTP-compost: kleine batches, datagedreven, voorspelbare kwaliteit.
+3.4 Service & Monitoring
+	•	Onderhoudscontracten.
+	•	Sensoriek + online datamonitoring.
+	•	Kwaliteitsanalyse compost.
 
-**Effect:** betrouwbaarder voor potgrond, landbouw en regeneratieve systemen.
+⸻
 
----
+4. Kostenstructuur
 
-### 4.4 Thermische stabiliteit = hogere humusvorming
-- CTP-reactoren vermijden anaerobe zones en onvolledige afbraak
-- Geen "koude plekken"
-- Consistente 55–60°C kern → optimale humificatie
+4.1 CAPEX
+	•	Reactor: €2.000–€50.000.
+	•	Warmtewisselaars + leidingen: €1.000–€8.000.
+	•	Buffervat (5–50 m³): €1.500–€15.000.
+	•	Sensoren + PLC + sturing: €150–€2.000.
 
-**Effect:** hogere koolstofvastlegging en CO₂-opslag.
+Totaal: €5.000–€150.000.
 
----
+4.2 OPEX
+	•	Arbeid: 3–10 uur/jaar → €100–€800.
+	•	Ventilatie + pomp: €50–€150/jaar.
+	•	Onderhoud: €50–€250/jaar.
 
-### 4.5 Geen verontreinigingsmix
-Bij grote installaties:
-- hogere kans op plastics, glas, metalen, steentjes
+Totaal OPEX: €200–€1.000/jaar.
 
-Bij CTP:
-- gecontroleerde inputstromen → hogere zuiverheid
+⸻
 
-**Effect:** geschikter voor hoogwaardige toepassingen.
+5. Financiële Performantie
 
----
+5.1 Warmte-opbrengst
+	•	300–700 kWh per m³ per cyclus.
+	•	10–150 m³ reactoren → 3.000–70.000 kWh per cyclus.
+	•	Sequentiële reactoren → 20.000–160.000 kWh/jaar.
 
-## 5. Economische meerwaarde van CTP-compost
-### 5.1 Werkelijke waarde (niet bulkprijs)
-Bulkprijs (€5–€25/t) is misleidend: het is de **prijs van laagwaardige GFT-compost**.
+5.2 Terugverdientijd (TVT)
+	•	Kleine schaal: 2–4 jaar.
+	•	Middenschaal: 3–5 jaar.
+	•	Grote schaal: 2–4 jaar.
 
-De economische waarde van CTP-compost moet worden berekend volgens:
+5.3 Risicoprofiel
+	•	Geen verbranding, geen gas → laag technisch risico.
+	•	Lage CAPEX → laag financieel risico.
+	•	Stabiele thermische output.
 
-### ✔ Retailvervangwaarde
-- Retailcompost kost €100–€280 per ton
-- CTP-compost kan deze perfect vervangen op tuinbouw- en kleinschalige markten
+⸻
 
-### ✔ Landbouwbodemwaarde
-- Extra opbrengst: 5–25%
-- Waarde: €100–€700 per hectare per jaar
+6. Schaalmodellen
 
-### ✔ Waterretentie (klimaatadaptatie)
-- 10–30% minder irrigatiebehoefte
-- Waarde varieert van €50–€400 per hectare per jaar
+6.1 Kleine schaal (boerderij / atelier)
+	•	10–30 m³ reactor.
+	•	CAPEX: €5k–€25k.
+	•	Warmte: 5.000–20.000 kWh/jaar.
+	•	Totale waarde: €1.450–€9.600/jaar.
+	•	TVT: 2–4 jaar.
+	•	Concurrentie: warmtepomp.
 
-### ✔ Koolstofopslag (toekomstige carbon credits)
-- Potentieel €20–€200 per ton CO₂-equivalent
+6.2 Middenschaal (kas / bedrijventerrein)
+	•	30–100 m³ reactor.
+	•	CAPEX: €20k–€60k.
+	•	Warmte: 20.000–80.000 kWh/jaar.
+	•	Totale waarde: €4.300–€30.000/jaar.
+	•	TVT: 3–5 jaar.
+	•	Concurrentie: pellet/gas.
 
-### ✔ Transport- en verwerkingsbesparing
-- Vermeden GFT-keten: €40–€240 per ton
+6.3 Grote schaal (circulaire hubs / warmtenetten)
+	•	100–150 m³ × 3–4 reactoren.
+	•	CAPEX: €80k–€150k.
+	•	Warmte: 60.000–160.000 kWh/jaar.
+	•	Totale waarde: €17.000–€97.000/jaar.
+	•	TVT: 2–4 jaar.
+	•	Concurrentie: WKK/biogas.
 
-**Totaal economische waarde van CTP-compost:**  
-**€150–€750 per ton** (afhankelijk van toepassing)
+⸻
 
-Dit is **6 tot 30 keer hoger** dan bulkcompost.
+7. Go-To-Market Strategie
 
----
+7.1 Doelsegmenten
+	•	Glastuinbouw
+	•	Cohousing & wijken
+	•	Landbouwbedrijven
+	•	Bedrijventerreinen
+	•	Gemeenten & circulaire hubs
 
-## 6. Samenvattende vergelijking
-| Eigenschap | Bulkcompost | CTP-compost | Voordeel |
-|------------|-------------|-------------|----------|
-| Microbiële activiteit | laag–matig | hoog | 🌱 betere bodemopbouw |
-| Homogeniteit | wisselend | stabiel | 🎯 voorspelbaar |
-| Zuiverheid | kan verontreinigd zijn | gecontroleerde input | 🔒 hogere kwaliteit |
-| Nutriënten | laag–matig | hoog | 🌾 hogere opbrengsten |
-| Koolstofretentie | laag | hoog | 🌍 klimaatwaarde |
-| Waterretentie | matig | hoog | 💧 minder irrigatie |
-| Echte waarde €/ton | €5–€25 | €150–€750 | 💰 6–30× hogere waarde |
+7.2 Businessmodellen
+	1.	Hardwareverkoop.
+	2.	Warmte-as-a-Service.
+	3.	Installatie & onderhoud.
+	4.	Licentiemodel.
+	5.	CTP Energy Hubs.
 
----
+⸻
 
-## 7. Conclusie
-CTP-compost is kwalitatief, ecologisch en economisch **fundamenteel verschillend** van standaard bulkcompost.
+8. Unique Selling Points (USP’s)
+	•	Laagste CAPEX van alle thermische warmtesystemen.
+	•	Meervoudige waardecreatie (warmte + compost + afvalreductie).
+	•	Hoge autonomie & lage OPEX.
+	•	Decentraal, schaalbaar en circulair.
+	•	Lage technische risico’s.
 
-Het is:
-- rijker aan microbiologie
-- constanter in kwaliteit
-- beter gestructureerd
-- duurzamer (hogere koolstofvastlegging)
-- waardevoller in landbouw en tuinbouw
-- een volwaardig circulair product
+⸻
 
-Daarom mag bulkcompostprijs nooit de economische referentie zijn binnen CTP-projecten.
+9. Conclusie
 
-CTP-compost is een **premium bodemproduct** met een werkelijke waarde die **meerdere malen hoger** ligt dan die van bulkcompost.
-
+Het CTP-businessmodel is financieel zeer sterk door de combinatie van lage investering, lage operationele kosten en drievoudige waardecreatie. Het biedt een circulair, schaalbaar en toekomstgericht alternatief voor fossiele warmte, klassieke compostering en grootschalige energie-infrastructuur.
